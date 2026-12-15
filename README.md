@@ -1,7 +1,12 @@
 <!-- cinematic-vfx-2026:begin -->
-<p align="center">
-  <img src="./readme-vfx/cinematic-2026.svg" width="100%" alt="CRYPTZERO — Local analysis and authorized decryption" />
-</p>
+<p align="center"><img src="./readme-vfx/cinematic-2026.svg" width="100%" alt="Project-specific animated artwork" /></p>
+
+## The file vault
+
+> **Use only files you own or are authorized to process.** The project focuses on supported encrypted containers and user-supplied credentials.
+
+**Reading guide:** file handling and supported formats are documented below, followed by configuration and security notes.
+
 <!-- cinematic-vfx-2026:end -->
 
 
