@@ -1,3 +1,9 @@
+<!-- cinematic-vfx-2026:begin -->
+<p align="center">
+  <img src="./readme-vfx/cinematic-2026.svg" width="100%" alt="CRYPTZERO — Local analysis and authorized decryption" />
+</p>
+<!-- cinematic-vfx-2026:end -->
+
 
 <div align="center">
 
